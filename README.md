@@ -2,9 +2,6 @@
 
 A low-cost, durable, open-source prosthetic hand for people missing two phalanges on each finger.
 
-<p align="center">
-  <img src="claudia-using-hand.jpg" width="420" alt="Claudia holding a water bottle with the prosthetic hand">
-</p>
 
 🔗 **CAD (Onshape):** <https://cad.onshape.com/documents/2bf0948c0f6b5be1b848873e/w/4f982a2b256dcb1968b1714a/e/2326693e9b2c98c8c4b35fae?configuration=default&renderMode=0&uiState=6af1c1c144321995f021fa74>
 📐 **Kinematics model (Desmos):** https://www.desmos.com/calculator/bnfynyphme
